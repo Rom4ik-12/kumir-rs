@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/kumir-core",
+    "crates/kumir-actors",
+    "crates/kumir-cli",
+    "crates/kumir-ide",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-or-later"
+
+[workspace.dependencies]
+thiserror = "2"
+eframe = "0.31"
+egui = "0.31"
+rfd = "0.15"

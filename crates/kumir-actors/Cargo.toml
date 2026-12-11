@@ -1,0 +1,9 @@
+[package]
+name = "kumir-actors"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+kumir-core = { path = "../kumir-core" }
+thiserror.workspace = true
